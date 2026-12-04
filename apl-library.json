@@ -1,0 +1,20 @@
+{
+  "name": "pdpyras",
+  "package": "pdpyras",
+  "version": "1.0.0",
+  "title": "مكتبة pdpyras — مكتبة pdpyras للغة APL للغة APL",
+  "description": "مكتبة pdpyras للغة APL. كلمات عربية للغة APL تلف حزمة pdpyras.",
+  "entry": "pdpyras_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdpyras"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdpyras"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdpyras"
+}
